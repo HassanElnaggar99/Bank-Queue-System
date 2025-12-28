@@ -8,13 +8,14 @@ public class BankQueue {
     private volatile ArrayList<TellerWindow> tellersQueue = new ArrayList<>();
     private volatile int totalNumber;
     private PrintWriter logsWriter;
+    private LastServed lastServed;
 
     public BankQueue() {
         this.totalNumber = 0;
     }
 
-    public BankQueue(PrintWriter fileWriter) {
-        this.logsWriter = fileWriter;
+    public BankQueue(PrintWriter logsWriter) {
+        this.logsWriter = logsWriter;
         this.totalNumber = 0;
     }
 
@@ -68,6 +69,7 @@ public class BankQueue {
 
         Reservation reservation = clientsQueue.get(0);
         TellerWindow tellerWindow = tellersQueue.get(0);
+        lastServed = new LastServed(reservation, tellerWindow);
         System.out.println("Number: " + reservation.getNumber() + ", " + reservation.getClient()
                 + " is served by " + tellerWindow.getTeller());
         try {
@@ -108,9 +110,42 @@ public class BankQueue {
         return logsWriter;
     }
 
-    public PrintWriter setFileWriter(PrintWriter fileWriter) {
-        this.logsWriter = fileWriter;
-        return fileWriter;
+    public PrintWriter setLogsWriter(PrintWriter logsWriter) {
+        this.logsWriter = logsWriter;
+        return logsWriter;
     }
 
+    public LastServed getLastServed() {
+        return lastServed;
+    }
+
+    public void setLastServed(LastServed lastServed) {
+        this.lastServed = lastServed;
+    }
+}
+
+class LastServed {
+    private Reservation reservation;
+    private TellerWindow teller;
+
+    public LastServed(Reservation reservation, TellerWindow teller) {
+        this.reservation = reservation;
+        this.teller = teller;
+    }
+
+    public Reservation getReservation() {
+        return reservation;
+    }
+
+    public void setReservation(Reservation reservation) {
+        this.reservation = reservation;
+    }
+
+    public TellerWindow getTeller() {
+        return teller;
+    }
+
+    public void setTeller(TellerWindow teller) {
+        this.teller = teller;
+    }
 }

@@ -19,7 +19,7 @@ public class bankGUI_Application extends Application {
         PrintWriter logsWriter = new PrintWriter(file);
 
         BankQueue bank = new BankQueue();
-        bank.setFileWriter(logsWriter);
+        bank.setLogsWriter(logsWriter);
         ExecutorService executor = Executors.newFixedThreadPool(4);
 
         FXMLLoader fxmlLoader = new FXMLLoader(bankGUI_Application.class.getResource("bankGUI-view.fxml"));

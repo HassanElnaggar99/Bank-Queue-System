@@ -7,11 +7,29 @@
 
 <BorderPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="480.0" prefWidth="854.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.phase_2.bankGUI_Controller">
    <bottom>
-      <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0" spacing="10.0" BorderPane.alignment="CENTER">
+      <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0" spacing="40.0" stylesheets="@bankGUI.css" BorderPane.alignment="CENTER">
          <children>
-            <Button fx:id="getTicketBtn" mnemonicParsing="false" onAction="#getTicket" text="Get Ticket" />
-            <Button fx:id="addTellerBtn" mnemonicParsing="false" onAction="#addTeller" text="Add Teller" />
-            <Button fx:id="randomBtn" mnemonicParsing="false" onAction="#runRandom" text="Random" />
+            <Button fx:id="getTicketBtn" mnemonicParsing="false" onAction="#getTicket" style="-fx-background-color: #7bcb73;" styleClass="myButton" text="Get Ticket">
+               <padding>
+                  <Insets bottom="10.0" left="30.0" right="30.0" top="10.0" />
+               </padding>
+               <font>
+                  <Font name="Arial Bold" size="24.0" />
+               </font></Button>
+            <Button fx:id="addTellerBtn" mnemonicParsing="false" onAction="#addTeller" style="-fx-background-color: #55aee3;" styleClass="myButton" text="Add Teller">
+               <padding>
+                  <Insets bottom="10.0" left="30.0" right="30.0" top="10.0" />
+               </padding>
+               <font>
+                  <Font name="Arial Bold" size="24.0" />
+               </font></Button>
+            <Button fx:id="randomBtn" mnemonicParsing="false" onAction="#runRandom" style="-fx-background-color: #d9615d;" styleClass="myButton" text="Random">
+               <padding>
+                  <Insets bottom="10.0" left="30.0" right="30.0" top="10.0" />
+               </padding>
+               <font>
+                  <Font name="Arial Bold" size="24.0" />
+               </font></Button>
          </children>
          <padding>
             <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
@@ -22,7 +40,7 @@
       <Point3D />
    </rotationAxis>
    <center>
-      <VBox fx:id="queueBox" maxWidth="-Infinity" prefHeight="280.0" prefWidth="300.0" spacing="10.0" style="-fx-border-color: red;" BorderPane.alignment="CENTER">
+      <VBox fx:id="queueBox" maxWidth="-Infinity" prefHeight="280.0" prefWidth="300.0" spacing="10.0" style="-fx-border-color: #F44336; -fx-background-radius: 20; -fx-border-radius: 20; -fx-border-width: 10;" BorderPane.alignment="CENTER">
          <children>
             <Label prefWidth="300.0" style="-fx-background-radius: 10; -fx-background-color: lightBlue;" text="Current Queue">
                <padding>
@@ -39,10 +57,16 @@
    <top>
       <HBox prefHeight="10.0" prefWidth="200.0" BorderPane.alignment="CENTER" />
    </top>
-   <right>
-      <AnchorPane prefHeight="200.0" prefWidth="200.0" BorderPane.alignment="CENTER" />
-   </right>
    <left>
       <AnchorPane prefHeight="200.0" prefWidth="200.0" BorderPane.alignment="CENTER" />
    </left>
+   <right>
+      <VBox fx:id="currentServe" alignment="TOP_CENTER" prefHeight="200.0" prefWidth="200.0" style="-fx-background-color: #3d4b5d; -fx-background-radius: 20;" BorderPane.alignment="TOP_LEFT">
+         <padding>
+            <Insets bottom="6.0" left="10.0" right="6.0" top="20.0" />
+         </padding></VBox>
+   </right>
+   <padding>
+      <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+   </padding>
 </BorderPane>

@@ -4,6 +4,23 @@
     -fx-font-weight: bold;
     -fx-font-size: 20px;
     -fx-padding: 6px 6px 6px 24px;
+    -fx-pref-width: 300px;
 }
 
+.serve {
     -fx-text-fill: white;
+    -fx-font-family: Arial;
+    -fx-font-weight: bold;
+    -fx-font-size: 24px;
+    /*-fx-pref-width: 200px;*/
+}
+
+.bigText {
+    -fx-font-size: 80px;
+    -fx-padding: 50px 0 0 0;
+}
+
+.myButton {
+    -fx-text-fill: white;
+    -fx-background-radius: 16px;
+}

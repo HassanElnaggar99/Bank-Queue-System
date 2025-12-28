@@ -6,6 +6,7 @@ import javafx.fxml.FXML;
 import javafx.scene.control.Button;
 import javafx.scene.control.Label;
 import javafx.scene.layout.Pane;
+import javafx.scene.layout.VBox;
 
 import java.util.ArrayList;
 import java.util.Random;
@@ -22,6 +23,8 @@ public class bankGUI_Controller implements Mediator {
     private Pane queueBox;
     @FXML
     private Button randomBtn;
+    @FXML
+    private VBox currentServe;
 
     private BankQueue bank;
     private ExecutorService executor;
@@ -75,15 +78,25 @@ public class bankGUI_Controller implements Mediator {
         queueBox.getChildren().clear();
         Label header = new Label("Current Queue");
         header.getStyleClass().add("client");
-        header.setPrefWidth(300);
+//        header.setPrefWidth(300);
         queueBox.getChildren().add(header);
         ArrayList<Reservation> reservations = bank.getReservations();
         for (int i = 0; i < reservations.size() && i < 10; i++) {
             Reservation r = reservations.get(i);
             Label label = new Label(String.valueOf(r.getNumber()));
-            label.setPrefWidth(300);
+//            label.setPrefWidth(300);
             label.getStyleClass().add("client");
             queueBox.getChildren().add(label);
+        }
+
+        if (bank.getLastServed() != null) {
+            currentServe.getChildren().clear();
+            Label label1 = new Label("Now Serving:");
+            label1.getStyleClass().add("serve");
+            Label label2 = new Label(String.valueOf(bank.getLastServed().getReservation().getNumber()));
+            label2.getStyleClass().add("serve");
+            label2.getStyleClass().add("bigText");
+            currentServe.getChildren().addAll(label1, label2);
         }
     }
 
