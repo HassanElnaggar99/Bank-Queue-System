@@ -16,10 +16,10 @@ public class bankGUI_Application extends Application {
     @Override
     public void start(Stage stage) throws IOException {
         File file = new File("Logs.txt");
-        PrintWriter fileWriter = new PrintWriter(file);
+        PrintWriter logsWriter = new PrintWriter(file);
 
         BankQueue bank = new BankQueue();
-        bank.setFileWriter(fileWriter);
+        bank.setFileWriter(logsWriter);
         ExecutorService executor = Executors.newFixedThreadPool(4);
 
         FXMLLoader fxmlLoader = new FXMLLoader(bankGUI_Application.class.getResource("bankGUI-view.fxml"));
@@ -40,15 +40,15 @@ public class bankGUI_Application extends Application {
                 executor.awaitTermination(1, TimeUnit.MINUTES);
             } catch (InterruptedException e) {
                 System.out.println(e.getMessage());
-                fileWriter.println(e.getMessage());
+                logsWriter.println(e.getMessage());
             }
 
             System.out.println("Remaining reservations: " + bank.getReservations().size() + " " + bank.getReservations());
             System.out.println("Remaining tellers: " + bank.getAvailableTellers().size() + " " + bank.getAvailableTellers());
 
-            fileWriter.println("Remaining reservations: " + bank.getReservations().size() + " " + bank.getReservations());
-            fileWriter.println("Remaining tellers: " + bank.getAvailableTellers().size() + " " + bank.getAvailableTellers());
-            fileWriter.close();
+            logsWriter.println("Remaining reservations: " + bank.getReservations().size() + " " + bank.getReservations());
+            logsWriter.println("Remaining tellers: " + bank.getAvailableTellers().size() + " " + bank.getAvailableTellers());
+            logsWriter.close();
         });
     }
 }

@@ -1,6 +1,5 @@
 package org.example.phase_2;
 
-import java.io.IOException;
 import java.io.PrintWriter;
 import java.util.ArrayList;
 
@@ -8,14 +7,14 @@ public class BankQueue {
     private volatile ArrayList<Reservation> clientsQueue = new ArrayList<>();
     private volatile ArrayList<TellerWindow> tellersQueue = new ArrayList<>();
     private volatile int totalNumber;
-    private PrintWriter fileWriter;
+    private PrintWriter logsWriter;
 
     public BankQueue() {
         this.totalNumber = 0;
     }
 
     public BankQueue(PrintWriter fileWriter) {
-        this.fileWriter = fileWriter;
+        this.logsWriter = fileWriter;
         this.totalNumber = 0;
     }
 
@@ -25,7 +24,7 @@ public class BankQueue {
         reservation.setRemaining(getRemaining());
         System.out.println("Number: " + reservation.getNumber() + ", " + reservation.getClient() + " added to queue");
         try {
-            fileWriter.println("Number: " + reservation.getNumber() + ", " + reservation.getClient() + " added to queue");
+            logsWriter.println("Number: " + reservation.getNumber() + ", " + reservation.getClient() + " added to queue");
         } catch (Exception e) {
             System.out.println(e.getMessage());
         }
@@ -72,7 +71,7 @@ public class BankQueue {
         System.out.println("Number: " + reservation.getNumber() + ", " + reservation.getClient()
                 + " is served by " + tellerWindow.getTeller());
         try {
-            fileWriter.println("Number: " + reservation.getNumber() + ", " + reservation.getClient()
+            logsWriter.println("Number: " + reservation.getNumber() + ", " + reservation.getClient()
                     + " is served by " + tellerWindow.getTeller());
         } catch (Exception e) {
             System.out.println(e.getMessage());
@@ -105,12 +104,12 @@ public class BankQueue {
         return tellersQueue;
     }
 
-    public PrintWriter getFileWriter() {
-        return fileWriter;
+    public PrintWriter getLogsWriter() {
+        return logsWriter;
     }
 
     public PrintWriter setFileWriter(PrintWriter fileWriter) {
-        this.fileWriter = fileWriter;
+        this.logsWriter = fileWriter;
         return fileWriter;
     }
 
