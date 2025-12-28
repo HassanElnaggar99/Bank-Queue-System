@@ -9,8 +9,8 @@
    <bottom>
       <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0" spacing="10.0" BorderPane.alignment="CENTER">
          <children>
-            <Button fx:id="getTicketBtn" mnemonicParsing="false" onAction="#onGetTicketButtonClick" text="Get Ticket" />
-            <Button fx:id="addTellerBtn" mnemonicParsing="false" onAction="#onAddTellerButtonClick" text="Add Teller" />
+            <Button fx:id="getTicketBtn" mnemonicParsing="false" onAction="#getTicket" text="Get Ticket" />
+            <Button fx:id="addTellerBtn" mnemonicParsing="false" onAction="#addTeller" text="Add Teller" />
             <Button fx:id="randomBtn" mnemonicParsing="false" onAction="#runRandom" text="Random" />
          </children>
          <padding>

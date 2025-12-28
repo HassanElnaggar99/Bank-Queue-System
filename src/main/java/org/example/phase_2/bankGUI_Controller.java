@@ -13,7 +13,16 @@ import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Executors;
 import java.util.concurrent.TimeUnit;
 
-public class bankGUI_Controller {
+public class bankGUI_Controller implements Mediator {
+    @FXML
+    private Button getTicketBtn;
+    @FXML
+    private Button addTellerBtn;
+    @FXML
+    private Pane queueBox;
+    @FXML
+    private Button randomBtn;
+
     private BankQueue bank;
     private ExecutorService executor;
 
@@ -22,16 +31,9 @@ public class bankGUI_Controller {
         this.executor = executor;
     }
 
+    @Override
     @FXML
-    private Button getTicketBtn;
-
-    @FXML
-    private Button addTellerBtn;
-
-    @FXML
-    private Pane queueBox;
-
-    public void onGetTicketButtonClick() {
+    public void getTicket() {
 //        executor.execute(new Reservation(bank));
 //        handleChange();
 
@@ -49,7 +51,9 @@ public class bankGUI_Controller {
 
     }
 
-    public void onAddTellerButtonClick() {
+    @Override
+    @FXML
+    public void addTeller() {
 //        executor.execute(new TellerWindow(bank));
 //        handleChange();
 
@@ -83,9 +87,8 @@ public class bankGUI_Controller {
         }
     }
 
-    @FXML
-    private Button randomBtn;
 
+    @Override
     @FXML
     public void runRandom() {
         Random rnd= new Random();
@@ -93,9 +96,9 @@ public class bankGUI_Controller {
         for (int i = 0; i < count; i++) {
             int rndInt = rnd.nextInt(3);
             if (rndInt == 0) {
-                onAddTellerButtonClick();
+                addTeller();
             } else {
-                onGetTicketButtonClick();
+                getTicket();
             }
         }
     }

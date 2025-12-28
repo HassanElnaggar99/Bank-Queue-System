@@ -2,33 +2,157 @@ Number: 1, Name: ,  ID:  added to queue
 Number: 2, Name: ,  ID:  added to queue
 Number: 3, Name: ,  ID:  added to queue
 Number: 4, Name: ,  ID:  added to queue
-Number: 5, Name: ,  ID:  added to queue
-Number: 6, Name: ,  ID:  added to queue
-Number: 7, Name: ,  ID:  added to queue
-Number: 8, Name: ,  ID:  added to queue
-Number: 9, Name: ,  ID:  added to queue
 Number: 1, Name: ,  ID:  is served by Name: ,  ID: 
 Number: 2, Name: ,  ID:  is served by Name: ,  ID: 
 Number: 3, Name: ,  ID:  is served by Name: ,  ID: 
+Number: 4, Name: ,  ID:  is served by Name: ,  ID: 
+Number: 5, Name: ,  ID:  added to queue
+Number: 5, Name: ,  ID:  is served by Name: ,  ID: 
+Number: 6, Name: ,  ID:  added to queue
+Number: 6, Name: ,  ID:  is served by Name: ,  ID: 
+Number: 7, Name: ,  ID:  added to queue
+Number: 7, Name: ,  ID:  is served by Name: ,  ID: 
+Number: 8, Name: ,  ID:  added to queue
+Number: 9, Name: ,  ID:  added to queue
 Number: 10, Name: ,  ID:  added to queue
 Number: 11, Name: ,  ID:  added to queue
+Number: 8, Name: ,  ID:  is served by Name: ,  ID: 
 Number: 12, Name: ,  ID:  added to queue
-Number: 4, Name: ,  ID:  is served by Name: ,  ID: 
-Number: 5, Name: ,  ID:  is served by Name: ,  ID: 
-Number: 6, Name: ,  ID:  is served by Name: ,  ID: 
 Number: 13, Name: ,  ID:  added to queue
-Number: 7, Name: ,  ID:  is served by Name: ,  ID: 
+Number: 9, Name: ,  ID:  is served by Name: ,  ID: 
 Number: 14, Name: ,  ID:  added to queue
 Number: 15, Name: ,  ID:  added to queue
-Number: 16, Name: ,  ID:  added to queue
-Number: 8, Name: ,  ID:  is served by Name: ,  ID: 
-Number: 9, Name: ,  ID:  is served by Name: ,  ID: 
-Number: 17, Name: ,  ID:  added to queue
 Number: 10, Name: ,  ID:  is served by Name: ,  ID: 
+Number: 16, Name: ,  ID:  added to queue
+Number: 11, Name: ,  ID:  is served by Name: ,  ID: 
+Number: 17, Name: ,  ID:  added to queue
+Number: 12, Name: ,  ID:  is served by Name: ,  ID: 
 Number: 18, Name: ,  ID:  added to queue
 Number: 19, Name: ,  ID:  added to queue
-Number: 11, Name: ,  ID:  is served by Name: ,  ID: 
 Number: 20, Name: ,  ID:  added to queue
+Number: 13, Name: ,  ID:  is served by Name: ,  ID: 
+Number: 14, Name: ,  ID:  is served by Name: ,  ID: 
 Number: 21, Name: ,  ID:  added to queue
-Remaining reservations: 10 [{ Number: 12, Name: , remaining: 8 clients before you }, { Number: 13, Name: , remaining: 6 clients before you }, { Number: 14, Name: , remaining: 6 clients before you }, { Number: 15, Name: , remaining: 7 clients before you }, { Number: 16, Name: , remaining: 8 clients before you }, { Number: 17, Name: , remaining: 7 clients before you }, { Number: 18, Name: , remaining: 7 clients before you }, { Number: 19, Name: , remaining: 8 clients before you }, { Number: 20, Name: , remaining: 8 clients before you }, { Number: 21, Name: , remaining: 9 clients before you }]
-Remaining tellers: [] []
+Number: 22, Name: ,  ID:  added to queue
+Number: 15, Name: ,  ID:  is served by Name: ,  ID: 
+Number: 16, Name: ,  ID:  is served by Name: ,  ID: 
+Number: 17, Name: ,  ID:  is served by Name: ,  ID: 
+Number: 23, Name: ,  ID:  added to queue
+Number: 24, Name: ,  ID:  added to queue
+Number: 25, Name: ,  ID:  added to queue
+Number: 26, Name: ,  ID:  added to queue
+Number: 27, Name: ,  ID:  added to queue
+Number: 28, Name: ,  ID:  added to queue
+Number: 29, Name: ,  ID:  added to queue
+Number: 30, Name: ,  ID:  added to queue
+Number: 18, Name: ,  ID:  is served by Name: ,  ID: 
+Number: 19, Name: ,  ID:  is served by Name: ,  ID: 
+Number: 20, Name: ,  ID:  is served by Name: ,  ID: 
+Number: 31, Name: ,  ID:  added to queue
+Number: 32, Name: ,  ID:  added to queue
+Number: 33, Name: ,  ID:  added to queue
+Number: 21, Name: ,  ID:  is served by Name: ,  ID: 
+Number: 22, Name: ,  ID:  is served by Name: ,  ID: 
+Number: 34, Name: ,  ID:  added to queue
+Number: 35, Name: ,  ID:  added to queue
+Number: 23, Name: ,  ID:  is served by Name: ,  ID: 
+Number: 36, Name: ,  ID:  added to queue
+Number: 37, Name: ,  ID:  added to queue
+Number: 24, Name: ,  ID:  is served by Name: ,  ID: 
+Number: 38, Name: ,  ID:  added to queue
+Number: 39, Name: ,  ID:  added to queue
+Number: 25, Name: ,  ID:  is served by Name: ,  ID: 
+Number: 26, Name: ,  ID:  is served by Name: ,  ID: 
+Number: 40, Name: ,  ID:  added to queue
+Number: 27, Name: ,  ID:  is served by Name: ,  ID: 
+Number: 41, Name: ,  ID:  added to queue
+Number: 42, Name: ,  ID:  added to queue
+Number: 43, Name: ,  ID:  added to queue
+Number: 44, Name: ,  ID:  added to queue
+Number: 45, Name: ,  ID:  added to queue
+Number: 46, Name: ,  ID:  added to queue
+Number: 28, Name: ,  ID:  is served by Name: ,  ID: 
+Number: 29, Name: ,  ID:  is served by Name: ,  ID: 
+Number: 30, Name: ,  ID:  is served by Name: ,  ID: 
+Number: 47, Name: ,  ID:  added to queue
+Number: 48, Name: ,  ID:  added to queue
+Number: 49, Name: ,  ID:  added to queue
+Number: 50, Name: ,  ID:  added to queue
+Number: 51, Name: ,  ID:  added to queue
+Number: 52, Name: ,  ID:  added to queue
+Number: 53, Name: ,  ID:  added to queue
+Number: 54, Name: ,  ID:  added to queue
+Number: 31, Name: ,  ID:  is served by Name: ,  ID: 
+Number: 55, Name: ,  ID:  added to queue
+Number: 56, Name: ,  ID:  added to queue
+Number: 32, Name: ,  ID:  is served by Name: ,  ID: 
+Number: 57, Name: ,  ID:  added to queue
+Number: 33, Name: ,  ID:  is served by Name: ,  ID: 
+Number: 34, Name: ,  ID:  is served by Name: ,  ID: 
+Number: 35, Name: ,  ID:  is served by Name: ,  ID: 
+Number: 58, Name: ,  ID:  added to queue
+Number: 36, Name: ,  ID:  is served by Name: ,  ID: 
+Number: 59, Name: ,  ID:  added to queue
+Number: 60, Name: ,  ID:  added to queue
+Number: 61, Name: ,  ID:  added to queue
+Number: 62, Name: ,  ID:  added to queue
+Number: 63, Name: ,  ID:  added to queue
+Number: 37, Name: ,  ID:  is served by Name: ,  ID: 
+Number: 64, Name: ,  ID:  added to queue
+Number: 38, Name: ,  ID:  is served by Name: ,  ID: 
+Number: 39, Name: ,  ID:  is served by Name: ,  ID: 
+Number: 40, Name: ,  ID:  is served by Name: ,  ID: 
+Number: 65, Name: ,  ID:  added to queue
+Number: 66, Name: ,  ID:  added to queue
+Number: 67, Name: ,  ID:  added to queue
+Number: 68, Name: ,  ID:  added to queue
+Number: 69, Name: ,  ID:  added to queue
+Number: 41, Name: ,  ID:  is served by Name: ,  ID: 
+Number: 42, Name: ,  ID:  is served by Name: ,  ID: 
+Number: 43, Name: ,  ID:  is served by Name: ,  ID: 
+Number: 70, Name: ,  ID:  added to queue
+Number: 71, Name: ,  ID:  added to queue
+Number: 72, Name: ,  ID:  added to queue
+Number: 73, Name: ,  ID:  added to queue
+Number: 74, Name: ,  ID:  added to queue
+Number: 44, Name: ,  ID:  is served by Name: ,  ID: 
+Number: 45, Name: ,  ID:  is served by Name: ,  ID: 
+Number: 46, Name: ,  ID:  is served by Name: ,  ID: 
+Number: 47, Name: ,  ID:  is served by Name: ,  ID: 
+Number: 48, Name: ,  ID:  is served by Name: ,  ID: 
+Number: 49, Name: ,  ID:  is served by Name: ,  ID: 
+Number: 50, Name: ,  ID:  is served by Name: ,  ID: 
+Number: 51, Name: ,  ID:  is served by Name: ,  ID: 
+Number: 52, Name: ,  ID:  is served by Name: ,  ID: 
+Number: 53, Name: ,  ID:  is served by Name: ,  ID: 
+Number: 54, Name: ,  ID:  is served by Name: ,  ID: 
+Number: 55, Name: ,  ID:  is served by Name: ,  ID: 
+Number: 56, Name: ,  ID:  is served by Name: ,  ID: 
+Number: 57, Name: ,  ID:  is served by Name: ,  ID: 
+Number: 58, Name: ,  ID:  is served by Name: ,  ID: 
+Number: 59, Name: ,  ID:  is served by Name: ,  ID: 
+Number: 60, Name: ,  ID:  is served by Name: ,  ID: 
+Number: 61, Name: ,  ID:  is served by Name: ,  ID: 
+Number: 62, Name: ,  ID:  is served by Name: ,  ID: 
+Number: 63, Name: ,  ID:  is served by Name: ,  ID: 
+Number: 64, Name: ,  ID:  is served by Name: ,  ID: 
+Number: 65, Name: ,  ID:  is served by Name: ,  ID: 
+Number: 66, Name: ,  ID:  is served by Name: ,  ID: 
+Number: 67, Name: ,  ID:  is served by Name: ,  ID: 
+Number: 68, Name: ,  ID:  is served by Name: ,  ID: 
+Number: 69, Name: ,  ID:  is served by Name: ,  ID: 
+Number: 70, Name: ,  ID:  is served by Name: ,  ID: 
+Number: 71, Name: ,  ID:  is served by Name: ,  ID: 
+Number: 72, Name: ,  ID:  is served by Name: ,  ID: 
+Number: 73, Name: ,  ID:  is served by Name: ,  ID: 
+Number: 74, Name: ,  ID:  is served by Name: ,  ID: 
+Number: 75, Name: ,  ID:  added to queue
+Number: 75, Name: ,  ID:  is served by Name: ,  ID: 
+Number: 76, Name: ,  ID:  added to queue
+Number: 77, Name: ,  ID:  added to queue
+Number: 78, Name: ,  ID:  added to queue
+Number: 79, Name: ,  ID:  added to queue
+Number: 80, Name: ,  ID:  added to queue
+Number: 81, Name: ,  ID:  added to queue
+Remaining reservations: 6 [{ Number: 76, Name: , remaining: 0 clients before you }, { Number: 77, Name: , remaining: 1 clients before you }, { Number: 78, Name: , remaining: 2 clients before you }, { Number: 79, Name: , remaining: 3 clients before you }, { Number: 80, Name: , remaining: 4 clients before you }, { Number: 81, Name: , remaining: 5 clients before you }]
+Remaining tellers: 0 []
