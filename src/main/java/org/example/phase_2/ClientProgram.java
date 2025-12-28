@@ -1,3 +1,5 @@
+package org.example.phase_2;
+
 /*
 import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Executors;
@@ -39,36 +41,36 @@ import java.util.concurrent.TimeUnit;
 
 public class ClientProgram {
     public static void main(String[] args) throws InterruptedException {
-        BankQueue NBE = new BankQueue();
+        BankQueue bank = new BankQueue();
 //        ExecutorService executor = Executors.newCachedThreadPool();
         ExecutorService executor = Executors.newFixedThreadPool(5);
         int count = 5;
         for (int i = 0; i < count; i++) {
-            executor.execute(new Reservation(NBE));
-            executor.execute(new TellerWindow(NBE));
+            executor.execute(new Reservation(bank));
+            executor.execute(new TellerWindow(bank));
         }
 
 /*
         for (int i = 0; i < count; i++) {
-            executor.execute(new Reservation(NBE));
-            executor.execute(new Reservation(NBE));
-            executor.execute(new TellerWindow(NBE));
+            executor.execute(new Reservation(bank));
+            executor.execute(new Reservation(bank));
+            executor.execute(new TellerWindow(bank));
         }
 */
 
 /*
         for (int i = 0; i < count; i++) {
-            executor.execute(new Reservation(NBE));
-            executor.execute(new TellerWindow(NBE));
-            executor.execute(new TellerWindow(NBE));
+            executor.execute(new Reservation(bank));
+            executor.execute(new TellerWindow(bank));
+            executor.execute(new TellerWindow(bank));
         }
 */
 
         executor.shutdown();
         executor.awaitTermination(1, TimeUnit.MINUTES);
 
-        System.out.println("Remaining reservations: " + NBE.getReservations());
-        System.out.println("Remaining tellers: " + NBE.getAvailableTellers());
+        System.out.println("Remaining reservations: " + bank.getReservations());
+        System.out.println("Remaining tellers: " + bank.getAvailableTellers());
 
     }
 }

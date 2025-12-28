@@ -1,3 +1,5 @@
+package org.example.phase_2;
+
 public class TellerWindow implements Runnable {
     private BankQueue bankQueue;
     private Teller teller;

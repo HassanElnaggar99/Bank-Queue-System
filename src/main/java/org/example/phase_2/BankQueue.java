@@ -1,3 +1,5 @@
+package org.example.phase_2;
+
 import java.util.ArrayList;
 
 public class BankQueue {

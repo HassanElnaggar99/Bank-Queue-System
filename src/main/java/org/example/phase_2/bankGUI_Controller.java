@@ -1,0 +1,103 @@
+package org.example.phase_2;
+
+import javafx.concurrent.Task;
+import javafx.event.ActionEvent;
+import javafx.fxml.FXML;
+import javafx.scene.control.Button;
+import javafx.scene.control.Label;
+import javafx.scene.layout.Pane;
+
+import java.util.ArrayList;
+import java.util.Random;
+import java.util.concurrent.ExecutorService;
+import java.util.concurrent.Executors;
+import java.util.concurrent.TimeUnit;
+
+public class bankGUI_Controller {
+    private BankQueue bank;
+    private ExecutorService executor;
+
+    public void setData(BankQueue bank, ExecutorService executor) {
+        this.bank = bank;
+        this.executor = executor;
+    }
+
+    @FXML
+    private Button getTicketBtn;
+
+    @FXML
+    private Button addTellerBtn;
+
+    @FXML
+    private Pane queueBox;
+
+    public void onGetTicketButtonClick() {
+//        executor.execute(new Reservation(bank));
+//        handleChange();
+
+        Task<Void> task = new Task<>() {
+            @Override
+            protected Void call() {
+                new Reservation(bank).run();
+                return null;
+            }
+        };
+
+        task.setOnSucceeded(e -> handleChange());
+
+        executor.execute(task);
+
+    }
+
+    public void onAddTellerButtonClick() {
+//        executor.execute(new TellerWindow(bank));
+//        handleChange();
+
+        Task<Void> task = new Task<>() {
+            @Override
+            protected Void call() {
+                new TellerWindow(bank).run();
+                return null;
+            }
+        };
+
+        task.setOnSucceeded(e -> handleChange());
+
+        executor.execute(task);
+
+    }
+
+    public void handleChange() {
+        queueBox.getChildren().clear();
+        Label header = new Label("Current Queue");
+        header.getStyleClass().add("client");
+        header.setPrefWidth(300);
+        queueBox.getChildren().add(header);
+        ArrayList<Reservation> reservations = bank.getReservations();
+        for (int i = 0; i < reservations.size() && i < 10; i++) {
+            Reservation r = reservations.get(i);
+            Label label = new Label(String.valueOf(r.getNumber()));
+            label.setPrefWidth(300);
+            label.getStyleClass().add("client");
+            queueBox.getChildren().add(label);
+        }
+    }
+
+    @FXML
+    private Button randomBtn;
+
+    @FXML
+    public void runRandom() {
+        Random rnd= new Random();
+        int count = 100;
+        for (int i = 0; i < count; i++) {
+            int rndInt = rnd.nextInt(3);
+            if (rndInt == 0) {
+                onAddTellerButtonClick();
+            } else {
+                onGetTicketButtonClick();
+            }
+        }
+    }
+
+}

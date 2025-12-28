@@ -1,3 +1,5 @@
+package org.example.phase_2;
+
 public abstract class Person {
     private String name;
     private String id;

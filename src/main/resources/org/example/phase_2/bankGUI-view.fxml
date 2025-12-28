@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<BorderPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="480.0" prefWidth="854.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.phase_2.bankGUI_Controller">
+   <bottom>
+      <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0" spacing="10.0" BorderPane.alignment="CENTER">
+         <children>
+            <Button fx:id="getTicketBtn" mnemonicParsing="false" onAction="#onGetTicketButtonClick" text="Get Ticket" />
+            <Button fx:id="addTellerBtn" mnemonicParsing="false" onAction="#onAddTellerButtonClick" text="Add Teller" />
+            <Button fx:id="randomBtn" mnemonicParsing="false" onAction="#runRandom" text="Random" />
+         </children>
+         <padding>
+            <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+         </padding>
+      </HBox>
+   </bottom>
+   <rotationAxis>
+      <Point3D />
+   </rotationAxis>
+   <center>
+      <VBox fx:id="queueBox" maxWidth="-Infinity" prefHeight="280.0" prefWidth="300.0" spacing="10.0" style="-fx-border-color: red;" BorderPane.alignment="CENTER">
+         <children>
+            <Label prefWidth="300.0" style="-fx-background-radius: 10; -fx-background-color: lightBlue;" text="Current Queue">
+               <padding>
+                  <Insets bottom="6.0" left="24.0" right="6.0" top="6.0" />
+               </padding>
+               <font>
+                  <Font name="System Bold" size="20.0" />
+               </font></Label>
+         </children>
+         <padding>
+            <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+         </padding></VBox>
+   </center>
+   <top>
+      <HBox prefHeight="10.0" prefWidth="200.0" BorderPane.alignment="CENTER" />
+   </top>
+   <right>
+      <AnchorPane prefHeight="200.0" prefWidth="200.0" BorderPane.alignment="CENTER" />
+   </right>
+   <left>
+      <AnchorPane prefHeight="200.0" prefWidth="200.0" BorderPane.alignment="CENTER" />
+   </left>
+</BorderPane>

@@ -1,3 +1,5 @@
+package org.example.phase_2;
+
 public class Reservation implements Runnable {
     private BankClient client;
     private int number;
