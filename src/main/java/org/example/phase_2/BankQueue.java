@@ -1,15 +1,21 @@
 package org.example.phase_2;
 
+import java.io.IOException;
+import java.io.PrintWriter;
 import java.util.ArrayList;
 
 public class BankQueue {
     private volatile ArrayList<Reservation> clientsQueue = new ArrayList<>();
     private volatile ArrayList<TellerWindow> tellersQueue = new ArrayList<>();
     private volatile int totalNumber;
+    private PrintWriter fileWriter;
 
     public BankQueue() {
-//        this.clientsQueue = new ArrayList<>();
-//        this.tellersQueue = new ArrayList<>();
+        this.totalNumber = 0;
+    }
+
+    public BankQueue(PrintWriter fileWriter) {
+        this.fileWriter = fileWriter;
         this.totalNumber = 0;
     }
 
@@ -18,6 +24,12 @@ public class BankQueue {
         reservation.setNumber(totalNumber);
         reservation.setRemaining(getRemaining());
         System.out.println("Number: " + reservation.getNumber() + ", " + reservation.getClient() + " added to queue");
+        try {
+            fileWriter.println("Number: " + reservation.getNumber() + ", " + reservation.getClient() + " added to queue");
+        } catch (Exception e) {
+            System.out.println(e.getMessage());
+        }
+
         clientsQueue.add(reservation);
         serveClient();
     }
@@ -59,6 +71,12 @@ public class BankQueue {
         TellerWindow tellerWindow = tellersQueue.get(0);
         System.out.println("Number: " + reservation.getNumber() + ", " + reservation.getClient()
                 + " is served by " + tellerWindow.getTeller());
+        try {
+            fileWriter.println("Number: " + reservation.getNumber() + ", " + reservation.getClient()
+                    + " is served by " + tellerWindow.getTeller());
+        } catch (Exception e) {
+            System.out.println(e.getMessage());
+        }
         clientsQueue.remove(0);
         tellersQueue.remove(0);
     }
@@ -86,4 +104,14 @@ public class BankQueue {
     public ArrayList<TellerWindow> getAvailableTellers() {
         return tellersQueue;
     }
+
+    public PrintWriter getFileWriter() {
+        return fileWriter;
+    }
+
+    public PrintWriter setFileWriter(PrintWriter fileWriter) {
+        this.fileWriter = fileWriter;
+        return fileWriter;
+    }
+
 }

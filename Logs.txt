@@ -1,0 +1,34 @@
+Number: 1, Name: ,  ID:  added to queue
+Number: 2, Name: ,  ID:  added to queue
+Number: 3, Name: ,  ID:  added to queue
+Number: 4, Name: ,  ID:  added to queue
+Number: 5, Name: ,  ID:  added to queue
+Number: 6, Name: ,  ID:  added to queue
+Number: 7, Name: ,  ID:  added to queue
+Number: 8, Name: ,  ID:  added to queue
+Number: 9, Name: ,  ID:  added to queue
+Number: 1, Name: ,  ID:  is served by Name: ,  ID: 
+Number: 2, Name: ,  ID:  is served by Name: ,  ID: 
+Number: 3, Name: ,  ID:  is served by Name: ,  ID: 
+Number: 10, Name: ,  ID:  added to queue
+Number: 11, Name: ,  ID:  added to queue
+Number: 12, Name: ,  ID:  added to queue
+Number: 4, Name: ,  ID:  is served by Name: ,  ID: 
+Number: 5, Name: ,  ID:  is served by Name: ,  ID: 
+Number: 6, Name: ,  ID:  is served by Name: ,  ID: 
+Number: 13, Name: ,  ID:  added to queue
+Number: 7, Name: ,  ID:  is served by Name: ,  ID: 
+Number: 14, Name: ,  ID:  added to queue
+Number: 15, Name: ,  ID:  added to queue
+Number: 16, Name: ,  ID:  added to queue
+Number: 8, Name: ,  ID:  is served by Name: ,  ID: 
+Number: 9, Name: ,  ID:  is served by Name: ,  ID: 
+Number: 17, Name: ,  ID:  added to queue
+Number: 10, Name: ,  ID:  is served by Name: ,  ID: 
+Number: 18, Name: ,  ID:  added to queue
+Number: 19, Name: ,  ID:  added to queue
+Number: 11, Name: ,  ID:  is served by Name: ,  ID: 
+Number: 20, Name: ,  ID:  added to queue
+Number: 21, Name: ,  ID:  added to queue
+Remaining reservations: 10 [{ Number: 12, Name: , remaining: 8 clients before you }, { Number: 13, Name: , remaining: 6 clients before you }, { Number: 14, Name: , remaining: 6 clients before you }, { Number: 15, Name: , remaining: 7 clients before you }, { Number: 16, Name: , remaining: 8 clients before you }, { Number: 17, Name: , remaining: 7 clients before you }, { Number: 18, Name: , remaining: 7 clients before you }, { Number: 19, Name: , remaining: 8 clients before you }, { Number: 20, Name: , remaining: 8 clients before you }, { Number: 21, Name: , remaining: 9 clients before you }]
+Remaining tellers: [] []

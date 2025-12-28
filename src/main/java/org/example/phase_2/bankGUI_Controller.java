@@ -89,7 +89,7 @@ public class bankGUI_Controller {
     @FXML
     public void runRandom() {
         Random rnd= new Random();
-        int count = 100;
+        int count = 10;
         for (int i = 0; i < count; i++) {
             int rndInt = rnd.nextInt(3);
             if (rndInt == 0) {

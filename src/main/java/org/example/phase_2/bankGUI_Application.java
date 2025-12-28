@@ -5,7 +5,9 @@ import javafx.fxml.FXMLLoader;
 import javafx.scene.Scene;
 import javafx.stage.Stage;
 
+import java.io.File;
 import java.io.IOException;
+import java.io.PrintWriter;
 import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Executors;
 import java.util.concurrent.TimeUnit;
@@ -13,10 +15,12 @@ import java.util.concurrent.TimeUnit;
 public class bankGUI_Application extends Application {
     @Override
     public void start(Stage stage) throws IOException {
+        File file = new File("Logs.txt");
+        PrintWriter fileWriter = new PrintWriter(file);
+
         BankQueue bank = new BankQueue();
+        bank.setFileWriter(fileWriter);
         ExecutorService executor = Executors.newFixedThreadPool(4);
-
-
 
         FXMLLoader fxmlLoader = new FXMLLoader(bankGUI_Application.class.getResource("bankGUI-view.fxml"));
         Scene scene = new Scene(fxmlLoader.load());
@@ -26,7 +30,7 @@ public class bankGUI_Application extends Application {
         guiController.setData(bank, executor);
 
 
-        stage.setTitle("Hello!");
+        stage.setTitle("Bank!");
         stage.setScene(scene);
         stage.show();
 
@@ -36,10 +40,15 @@ public class bankGUI_Application extends Application {
                 executor.awaitTermination(1, TimeUnit.MINUTES);
             } catch (InterruptedException e) {
                 System.out.println(e.getMessage());
+                fileWriter.println(e.getMessage());
             }
 
-            System.out.println("Remaining reservations: " + bank.getReservations());
-            System.out.println("Remaining tellers: " + bank.getAvailableTellers());
+            System.out.println("Remaining reservations: " + bank.getReservations().size() + " " + bank.getReservations());
+            System.out.println("Remaining tellers: " + bank.getAvailableTellers().size() + " " + bank.getAvailableTellers());
+
+            fileWriter.println("Remaining reservations: " + bank.getReservations().size() + " " + bank.getReservations());
+            fileWriter.println("Remaining tellers: " + bank.getAvailableTellers().size() + " " + bank.getAvailableTellers());
+            fileWriter.close();
         });
     }
 }
