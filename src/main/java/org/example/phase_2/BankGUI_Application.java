@@ -12,7 +12,7 @@ import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Executors;
 import java.util.concurrent.TimeUnit;
 
-public class bankGUI_Application extends Application {
+public class BankGUI_Application extends Application {
     @Override
     public void start(Stage stage) throws IOException {
         File file = new File("Logs.txt");
@@ -22,11 +22,11 @@ public class bankGUI_Application extends Application {
         bank.setLogsWriter(logsWriter);
         ExecutorService executor = Executors.newFixedThreadPool(4);
 
-        FXMLLoader fxmlLoader = new FXMLLoader(bankGUI_Application.class.getResource("bankGUI-view.fxml"));
+        FXMLLoader fxmlLoader = new FXMLLoader(BankGUI_Application.class.getResource("BankGUI-view.fxml"));
         Scene scene = new Scene(fxmlLoader.load());
-        scene.getStylesheets().add(getClass().getResource("bankGUI.css").toExternalForm());
+        scene.getStylesheets().add(getClass().getResource("BankGUI.css").toExternalForm());
 
-        bankGUI_Controller guiController = (bankGUI_Controller) fxmlLoader.getController();
+        BankGUI_Controller guiController = (BankGUI_Controller) fxmlLoader.getController();
         guiController.setData(bank, executor);
 
 

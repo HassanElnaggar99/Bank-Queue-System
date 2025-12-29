@@ -1,5 +1,9 @@
+// Old CLI Client
+
+/*
 package org.example.phase_2;
 
+*/
 /*
 import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Executors;
@@ -32,7 +36,8 @@ public class ClientProgram {
 
     }
 }
-*/
+*//*
+
 
 
 import java.util.concurrent.ExecutorService;
@@ -50,21 +55,25 @@ public class ClientProgram {
             executor.execute(new TellerWindow(bank));
         }
 
+*/
 /*
         for (int i = 0; i < count; i++) {
             executor.execute(new Reservation(bank));
             executor.execute(new Reservation(bank));
             executor.execute(new TellerWindow(bank));
         }
-*/
+*//*
 
+
+*/
 /*
         for (int i = 0; i < count; i++) {
             executor.execute(new Reservation(bank));
             executor.execute(new TellerWindow(bank));
             executor.execute(new TellerWindow(bank));
         }
-*/
+*//*
+
 
         executor.shutdown();
         executor.awaitTermination(1, TimeUnit.MINUTES);
@@ -74,3 +83,4 @@ public class ClientProgram {
 
     }
 }
+*/

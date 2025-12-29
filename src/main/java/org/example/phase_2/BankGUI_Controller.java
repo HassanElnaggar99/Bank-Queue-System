@@ -1,7 +1,6 @@
 package org.example.phase_2;
 
 import javafx.concurrent.Task;
-import javafx.event.ActionEvent;
 import javafx.fxml.FXML;
 import javafx.scene.control.Button;
 import javafx.scene.control.Label;
@@ -11,10 +10,8 @@ import javafx.scene.layout.VBox;
 import java.util.ArrayList;
 import java.util.Random;
 import java.util.concurrent.ExecutorService;
-import java.util.concurrent.Executors;
-import java.util.concurrent.TimeUnit;
 
-public class bankGUI_Controller implements Mediator {
+public class BankGUI_Controller implements Mediator {
     @FXML
     private Button getTicketBtn;
     @FXML
